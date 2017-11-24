@@ -13,9 +13,13 @@ The grey scale image has each of its 28x28 pixels taking on values in the range 
 Since the data from Kaggle contains 60000 rows which can be time taking if taken entirely, I took the first 5000 rows.  
 The kernel was really helpful in getting started with this problem.  
 Thanks to the author.  
-  
+
 24/11/2017:     
 Logistic Regression gave an accuracy of 79% before scaling the pixels.  		
 After scaling, it was 86%. But on test data, it was 79% accurate.  
+
+The below plot shows the accuracy of different classification algorithms.  
+![Image](https://github.com/theimgclist/PracticeGround/blob/master/Kaggle/DigitRecognizer/Data/digit.png)  
+Looks like KNeighbors is the winner.
 
 
